@@ -931,6 +931,8 @@ img {
 
   .project-grid {
     margin: 1.5rem 0 0;
+    // Fill the row even when there are fewer than three cards
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
   }
 }
 
